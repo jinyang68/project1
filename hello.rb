@@ -5,3 +5,5 @@ puts 'hi'
 puts 'hola'
 
 puts 'aloha'
+
+puts 'ni hao'
